@@ -4,6 +4,18 @@
 
 Make a DisplayLink USB-C dock (Dell D6000, `17e9:6006`) drive a real desktop on an NVIDIA DRIVE Thor drive-unit board whose rootfs is **read-only, has no apt, and has no native display path** — including surviving dirty power cycles.
 
+## Start here / 从这里开始
+
+| What you want | Where to go |
+|---|---|
+| AI agent / check-listed reproduction | `AI-REPRODUCTION-GUIDE.md` (A0–A8) |
+| Just light up a minimal proof (full-screen clock) | Route A below → `docs/02` + `scripts/evdi-display-client.sh` |
+| Full XFCE desktop on the board | Route B → `docs/03` + Release asset `desktop-rootfs.tgz` |
+| Debug someone else's broken setup | Route C → `docs/05` |
+| Understand why it blacks out | [Why this is hard](#why-this-is-hard-and-why-most-attempts-end-in-a-black-screen) → `docs/02` |
+| Prebuilt release assets (rootfs + driver stack) | [Release assets](#release-assets) table below |
+| 中文复现手册 | [AI-REPRODUCTION-GUIDE.md](AI-REPRODUCTION-GUIDE.md)（全文中文，A0–A8） |
+
 | Field-tested result (all measured on the target board) | Value |
 |---|---|
 | Dock display | 1920x1080@60, stable, full desktop |
@@ -13,7 +25,7 @@ Make a DisplayLink USB-C dock (Dell D6000, `17e9:6006`) drive a real desktop on 
 | Dirty-power-cycle self-healing | v1.2 idempotent restore script, end-to-end drill passed (units deleted → restored → active) |
 | Portable rootfs rebuild | reproducible build, 8736 files / ~52 MB, EXIT=0 replay |
 
-中文对照见下方 [中文摘要](#中文摘要)。
+中文对照：AI 复现手册全文为中文（[AI-REPRODUCTION-GUIDE.md](AI-REPRODUCTION-GUIDE.md)）。
 
 ## Why this is hard (and why most attempts end in a black screen)
 

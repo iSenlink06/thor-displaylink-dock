@@ -100,7 +100,7 @@ DisplayLink binaries are © Synaptics and included here only for reproduction co
 ## Naming note / 代称说明
 
 - `/brand_data` is a **placeholder** for the board's writable persistent data partition (a large ext4 partition, name pattern `<vendor>_data`). Scripts **hard-code** `/brand_data` as that placeholder (including `scripts/apply_displaylink.sh` and the session script). If your partition name differs, sed-replace it across the repo before deploying — example in [AI-REPRODUCTION-GUIDE.md](AI-REPRODUCTION-GUIDE.md) §A7. Find your partition with `ls /` / `df -h`.
-- Board hostname/IP in examples (`192.168.1.105`) is a plain LAN address; replace with your board's.
+- Board hostname/IP in examples (`<BOARD-IP>`) is a plain LAN address; replace with your board's.
 - `nvidia` is the stock account name on NVIDIA DRIVE boards (as shipped), not a personal name.
 
 ## License

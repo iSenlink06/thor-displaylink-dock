@@ -106,3 +106,13 @@ DisplayLink binaries are © Synaptics and included here only for reproduction co
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## 致谢 / Acknowledgements
+
+本项目结合了网友与官方的方案，在此致谢：
+
+- [Synaptics](https://www.synaptics.com/products/displaylink-usb-graphics-software-ubuntu-63) — DisplayLink USB Graphics Software（DisplayLinkManager / DLM 驱动，闭源，官方下载）。
+- [Codecology/everything-displaylink](https://github.com/Codecology/everything-displaylink) — evdi 虚拟显卡内核模块（开源）。
+- Dell — D6000 USB-C 坞站（硬件载体）。
+
+网友免费分享，值得我们支持——如果这些方案帮到了你，欢迎给上游仓库点个 Star。
